@@ -19,4 +19,4 @@ To evaluate the robustness of **SelectSAM** with respect to the smoothing timesc
 ## 3. Key Observations
 
  Across nearly three orders of magnitude in $\gamma$ (from $0.5$ to $0.999$), the overall SAM trigger rate remains tightly bounded within a narrow range of **49.45%–50.00%** (peaking at **50.00%** when $\gamma = 0.99$), demonstrating that the adaptive selection mechanism reliably maintains its target computational budget (~50% SAM updates) regardless of the smoothing horizon.
-The highest test Top-1 accuracy exhibits minimal variance across all settings (**79.75%–80.26%**, within a $0.51\%$ spread), reaching **80.26%** at $\gamma = 0.99$[cite: 1]. These findings confirm that SelectSAM is insensitive to the choice of $\gamma$ and requires no delicate hyperparameter tuning.
+The highest test Top-1 accuracy exhibits minimal variance across all settings (**79.75%–80.26%**, within a $0.51\%$ spread), reaching **80.26%** at $\gamma = 0.99$. These findings confirm that SelectSAM is insensitive to the choice of $\gamma$ and requires no delicate hyperparameter tuning.
