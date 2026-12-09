@@ -24,5 +24,4 @@ To provide a comprehensive comparison against periodic sharpness-aware optimizat
 
 ## 3. Analysis
 
-Unlike LookSAM, which applies sharpness-aware perturbations at fixed intervals regardless of local loss geometry, SelectSAM dynamically triggers SAM updates only when the stochastic gradient aligns poorly with the momentum direction, allocating perturbation budgets to high-curvature optimization steps.
-Across both convolutional networks (ResNet-50, WideResNet-28-10, PyramidNet-110) and Vision Transformers on CIFAR-10 and CIFAR-100, SelectSAM consistently outperforms LookSAM under comparable computational overhead.
+Unlike LookSAM, which applies sharpness-aware perturbations at fixed intervals regardless of local loss geometry, SelectSAM dynamically triggers SAM updates only when the stochastic gradient aligns poorly with the momentum direction, allocating perturbation budgets to high-curvature optimization steps. Across both convolutional networks (ResNet-50, WideResNet-28-10, PyramidNet-110) and Vision Transformers on CIFAR-10 and CIFAR-100, SelectSAM achieves comparable or higher test accuracy than LookSAM—outperforming it on all settings except ResNet-50 on CIFAR-100—while consistently requiring less training time, demonstrating a more favorable trade-off between generalization and efficiency than LookSAM.
